@@ -1,0 +1,21 @@
+* {
+    font-family: 'Inter', sans-serif;
+}
+
+html, body {
+    scroll-behavior: smooth;
+}
+
+/* Thêm hiệu ứng hover nhẹ */
+a:hover {
+    opacity: 0.9;
+}
+
+/* Tuỳ chỉnh thanh cuộn */
+::-webkit-scrollbar {
+    width: 8px;
+}
+::-webkit-scrollbar-thumb {
+    background: linear-gradient(to bottom, #ef4444, #0ea5e9);
+    border-radius: 10px;
+}
